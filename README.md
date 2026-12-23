@@ -5,7 +5,6 @@
 **Developer · Problem Solver**
 
 <a href="https://www.linkedin.com/in/arbaz-shoukat">![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat&logo=linkedin&logoColor=0A66C2)</a>
-<a href="mailto:marbaz00471@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=flat&logo=gmail&logoColor=EA4335)</a>
 
 </div>
 
